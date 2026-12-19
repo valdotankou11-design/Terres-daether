@@ -1,0 +1,13 @@
+{
+  "name": "terres-daether",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RPG 3D fantasy (nom provisoire) — Mission 01 : fondations du monde. Site statique Three.js, déployé sur Vercel.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "check": "node tools/check-world.mjs",
+    "test": "node tools/check-world.mjs"
+  },
+  "license": "UNLICENSED"
+}
